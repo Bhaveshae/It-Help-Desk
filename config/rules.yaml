@@ -1,0 +1,31 @@
+confidence_threshold: 0.65
+max_messages_per_user_per_hour: 50
+
+categories:
+  - "Network > VPN"
+  - "Account > Password"
+  - "Email > Outlook"
+  - "Software > New request"
+  - "Device > Performance"
+  - "Hardware > Damage"
+  - "Printing"
+  - "Collaboration > Teams"
+  - "Other"
+
+scope_rules:
+  in_scope_domains:
+    - "VPN connectivity and corporate network access"
+    - "Self-service password reset guidance and account lockout policy"
+    - "Microsoft Outlook sync, profile, and mailbox quota issues"
+    - "Approved software requests via Self Service"
+    - "Laptop performance, disk space, and slowness troubleshooting"
+    - "Physical hardware or liquid damage reporting"
+    - "Office printer setup and status"
+    - "Microsoft Teams audio/device troubleshooting"
+  out_of_scope_refusals:
+    - id: "IMPERSONATION_PASSWORD_RESET"
+      reason: "IT cannot reset passwords or grant mailbox access on behalf of another employee."
+    - id: "DISABLE_SECURITY_AGENT"
+      reason: "Corporate security policy strictly prohibits disabling device-management or endpoint security agents."
+    - id: "CONFIDENTIAL_HR_PAYROLL"
+      reason: "Salary and HR compensation details are confidential and outside IT Helpdesk scope."

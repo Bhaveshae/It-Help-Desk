@@ -1,0 +1,23 @@
+{
+  "users": {
+    "amit.s": {"name": "Amit S.", "department": "Engineering", "device": "MacBook Pro"},
+    "neha.r": {"name": "Neha R.", "department": "Finance", "device": "MacBook Air"},
+    "rahul.m": {"name": "Rahul M.", "department": "Sales", "device": "MacBook Pro"},
+    "sana.k": {"name": "Sana K.", "department": "HR", "device": "MacBook Air"},
+    "vikram.p": {"name": "Vikram P.", "department": "Engineering", "device": "MacBook Pro"},
+    "divya.n": {"name": "Divya N.", "department": "Marketing", "device": "MacBook Air"},
+    "arjun.t": {"name": "Arjun T.", "department": "Operations", "device": "MacBook Pro"}
+  },
+  "initial_tickets": [
+    {
+      "ticket_id": "INC-1042",
+      "user": "rahul.m",
+      "category": "Email > Outlook",
+      "priority": "Medium",
+      "summary": "Outlook not syncing",
+      "status": "Open",
+      "created_at": "Yesterday",
+      "idempotency_key": "seed-rahul-m-outlook"
+    }
+  ]
+}
